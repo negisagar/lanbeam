@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.LanBeamPhone" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#FF0D111C</item>
+        <item name="android:statusBarColor">#FF0D111C</item>
+        <item name="android:navigationBarColor">#FF0D111C</item>
+    </style>
+
+    <style name="PhoneBtn">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">52dp</item>
+        <item name="android:gravity">center</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textColor">#FFFFFFFF</item>
+        <item name="android:background">@drawable/btn_bg</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+</resources>

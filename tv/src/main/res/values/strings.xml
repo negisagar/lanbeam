@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LANBeam</string>
+    <string name="tv_subtitle">Stream a single video from your Phone or Mac over Wi-Fi</string>
+    <string name="scan">Scan</string>
+    <string name="player_mode_ask">Player: Ask</string>
+    <string name="player_mode_just">Player: Just Player</string>
+    <string name="player_mode_custom">Player: %1$s</string>
+    <string name="choose_player">Choose TV player</string>
+    <string name="waiting_title">Listening on Wi-Fi</string>
+    <string name="waiting_hint">Share a video from LANBeam on your Android phone or Mac.\nNothing is copied to TV storage — you can keep using your phone freely.</string>
+    <string name="from_device">From %1$s</string>
+    <string name="no_player">No compatible video player found</string>
+    <string name="sub_badge">SRT</string>
+    <string name="sub_note">Subtitle cached — pick \"%1$s\" in subtitle menu if player prompts</string>
+</resources>

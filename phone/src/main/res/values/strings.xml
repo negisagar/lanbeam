@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LANBeam</string>
+    <string name="browse_files">Files</string>
+    <string name="folder_all">All (%1$d)</string>
+    <string name="choose_folder">Filter by Folder</string>
+    <string name="pick_sub">+ Subtitle</string>
+    <string name="change_sub">Change Sub</string>
+    <string name="clear_sub">Clear</string>
+    <string name="start_beam">Share with TV</string>
+    <string name="switch_beam">Switch on TV</string>
+    <string name="stop_beam">Stop</string>
+    <string name="grant_media">Show Phone Videos</string>
+    <string name="search_hint">Search videos or folders...</string>
+    <string name="perm_title">Browse your videos right here</string>
+    <string name="perm_desc">Allow video access to see thumbnails, duration, resolution, and folders — or tap Files for any file.</string>
+    <string name="empty_videos">No matching videos found.\nTap folder filter or Files to browse.</string>
+    <string name="status_live">Live · %1$s</string>
+    <string name="sub_none">No subtitle attached</string>
+    <string name="sub_attached">Sub: %1$s</string>
+    <string name="sub_auto_matched">Auto-matched subtitle: %1$s</string>
+    <string name="notif_title">LANBeam active on Wi-Fi</string>
+    <string name="notif_stop">Stop</string>
+    <string name="no_wifi">Connect Phone &amp; TV to the same Wi-Fi first</string>
+</resources>
